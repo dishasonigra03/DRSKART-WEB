@@ -1,9 +1,0 @@
-node_modules/
-.env
-.env.*
-!.env.example
-public/uploads/
-scratch/
-dist/
-*.log
-.DS_Store
